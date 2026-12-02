@@ -1,11 +1,19 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css");
+
 * {
+  box-sizing: border-box;
   margin: 0.2rem;
 }
 
-/* .container {
-  margin: 0 auto; 
-  max-width: 900px;
-} */
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 960px;
+}
 
 h5 {
   font-size: 1.2rem;
@@ -13,11 +21,9 @@ h5 {
 }
 
 h6 {
-  font-size: 1.0rem;
-  margin: 0.1rem;
+  font-size: 1rem;
+  margin: 0.2rem 0;
 }
-
-
 
 header,
 nav,
@@ -27,42 +33,27 @@ footer {
   border: 1px solid #ccc;
 }
 
-header {
-  background-image: url(../images/background.jpg);
-  background-size: cover;
-}
-
-
-/* Ссылки */
-
 a {
-  color: rgb(0, 174, 255);
+  color: #0077cc;
 }
 
 .active {
-  background-color: #ddd;
+  font-weight: bold;
+  text-decoration: underline;
 }
 
-/* Навигация */
+/* Меню просто в ряд */
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  flex-direction: row;
-  justify-content: space-between;
+  justify-content: space-around;
   list-style: none;
 }
 
-ul a {
-  display: block;
-  padding: .5rem;
-  border: 1px solid #ccc;
-}
-
-
-/* Формы */
+/* Форма: каждое поле с новой строки */
 label {
   display: block;
-  margin-bottom: 1.2rem;
+  margin-bottom: 0.6rem;
 }
 
 input[type="text"],
@@ -70,69 +61,55 @@ input[type="email"],
 input[type="password"],
 select {
   display: block;
-  width: 80%;
-  padding: .3rem;
+  width: 250px;
 }
 
-/* Товары (#node_for_insert)*/
+/* Карточки товаров в ряд */
 #node_for_insert {
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-around;
+  justify-content: flex-start;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
 }
 
 #node_for_insert li {
   display: flex;
   flex-direction: column;
   width: 210px;
-  margin: 1.0rem;
-  padding: 1.0rem;
+  padding: 0.8rem;
   border: 1px solid #ccc;
 }
 
 #node_for_insert img {
-  align-self: center;
+  width: 100%;
   height: 150px;
+  object-fit: contain;
 }
 
 #node_for_insert input[type="number"] {
-  width: 2.0rem;
+  width: 3rem;
 }
 
-
-
-/* Участники (#people-list) */
+/* Карточки участников в ряд */
 #people-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-around;
+  justify-content: flex-start;
+  gap: 1rem;
 }
 
-#people-list>div {
+#people-list > div {
   display: flex;
   flex-direction: column;
-  margin: .25rem;
-  padding: .25rem;
+  width: 250px;
+  padding: 0.8rem;
   border: 1px solid #ccc;
 }
 
-#people-list>div {
-  width: min-content;
-}
-
 #people-list img {
-  align-self: center;
-  height: 250px;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
 }
-
-.margin_01rem {
-  margin: 0.1rem;
-}
-
-/* 
-@media (min-width: 768px) and (max-width: 1199.98px) {
-  body {
-    background-color: red;
-  }
-} */

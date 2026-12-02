@@ -1,90 +1,82 @@
 [
   {
-    "id": "1",
-    "title": "Товар 1",
-    "vendor_code": "111",
-    "description": "Описание 1",
-    "price": 100,
-    "img": "./images/uso_001.jpg"
-  },
-  {
     "id": "2",
-    "title": "Товар 2",
-    "vendor_code": "222",
-    "description": "Описание 2",
-    "price": 200,
-    "img": "./images/uso_002.jpg"
+    "title": "Конденсаторный микрофон Rode NT1",
+    "vendor_code": "SD-102",
+    "description": "Студийный микрофон с большой диафрагмой и сверхнизким уровнем собственного шума для чистой записи звука.",
+    "price": 28500,
+    "img": "./photos/Rode NT1.jpeg"
   },
   {
     "id": "3",
-    "title": "Товар 3",
-    "vendor_code": "333",
-    "description": "Описание 3",
-    "price": 300,
-    "img": "./images/uso_003.jpg"
+    "title": "Рекордер-пушка Zoom H6",
+    "vendor_code": "SD-103",
+    "description": "Портативный шестидорожечный рекордер со сменными микрофонными капсюлями для полевой записи и саунд-дизайна.",
+    "price": 34900,
+    "img": "./photos/Zoom H6.jpeg"
   },
   {
     "id": "4",
-    "title": "Товар 4",
-    "vendor_code": "444",
-    "description": "Описание 4",
-    "price": 400,
-    "img": "./images/uso_004.jpg"
+    "title": "Стереопары микрофонов Oktava MK-012",
+    "vendor_code": "SD-104",
+    "description": "Узкомембранные конденсаторные микрофоны для записи акустических инструментов и пространственных эффектов.",
+    "price": 31200,
+    "img": "./photos/Oktava MK-012.jpeg"
   },
   {
     "id": "5",
-    "title": "Товар 5",
-    "vendor_code": "555",
-    "description": "Описание 5",
-    "price": 400,
-    "img": "./images/uso_005.jpg"
+    "title": "Радиосистема DJI Mic 2",
+    "vendor_code": "SD-201",
+    "description": "Двухканальная беспроводная петличная система с 32-битной внутренней записью и интеллектуальным шумоподавлением.",
+    "price": 36900,
+    "img": "./photos/DJI Mic 2.jpeg"
   },
   {
     "id": "6",
-    "title": "Товар 6",
-    "vendor_code": "4446e",
-    "description": "Описание 6",
-    "price": 400,
-    "img": "./images/1_1.png"
+    "title": "Петличная система Rode Wireless PRO",
+    "vendor_code": "SD-202",
+    "description": "Компактная цифровая радиосистема с тайм-кодом и двумя петличными микрофонами Lavalier II в комплекте.",
+    "price": 42000,
+    "img": "./photos/Rode Wireless PRO.jpeg"
   },
   {
     "id": "7",
-    "title": "Товар 7",
-    "vendor_code": "777",
-    "description": "Описание 7",
-    "price": 700,
-    "img": "./images/1_2.png"
+    "title": "Проводная петличка Sennheiser ME 2",
+    "vendor_code": "SD-203",
+    "description": "Всенаправленный миниатюрный петличный микрофон с естественной передачей речи для интервью и съёмок.",
+    "price": 12400,
+    "img": "./photos/Sennheiser ME 2.jpeg"
   },
   {
     "id": "8",
-    "title": "Товар 8",
-    "vendor_code": "888",
-    "description": "Описание 8",
-    "price": 800,
-    "img": "./images/1_3.png"
+    "title": "Петличный микрофон Boya BY-M1 Pro",
+    "vendor_code": "SD-204",
+    "description": "Бюджетная петличка с переключателем режимов для камер и смартфонов, кабель 6 метров и выход на наушники.",
+    "price": 3200,
+    "img": "./photos/Boya BY-M1 Pro.jpeg"
   },
   {
     "id": "9",
-    "title": "Товар 9",
-    "vendor_code": "999",
-    "description": "Описание 9",
-    "price": 400,
-    "img": "./images/1_4.png"
+    "title": "DJ-контроллер Pioneer DDJ-FLX4",
+    "vendor_code": "SD-301",
+    "description": "Двухканальный DJ-контроллер с поддержкой Rekordbox и Serato, функцией Smart Fader и подключением по Bluetooth.",
+    "price": 41500,
+    "img": "./photos/DDJ-FLX4.jpeg"
   },
   {
     "id": "10",
-    "title": "Товар 10",
-    "vendor_code": "10000",
-    "description": "Описание 10",
-    "price": 900,
-    "img": "./images/1_5.png"
+    "title": "DJ-контроллер Native Instruments Traktor Kontrol S4 MK3",
+    "vendor_code": "SD-302",
+    "description": "Четырёхканальный контроллер с моторизованными джогами Haptic Drive и встроенным аудиоинтерфейсом.",
+    "price": 98000,
+    "img": "./photos/S4 MK3.jpeg"
   },
   {
     "id": "11",
-    "title": "Товар 11",
-    "vendor_code": "1100",
-    "description": "Описание 11",
-    "price": 1100,
-    "img": "./images/1_6.png"
+    "title": "DJ-контроллер Numark Mixtrack Platinum FX",
+    "vendor_code": "SD-303",
+    "description": "Четырёхдековый DJ-контроллер с цветными дисплеями в центре джогов и лепестками управления эффектами.",
+    "price": 33800,
+    "img": "./photos/Platinum FX.jpeg"
   }
 ]

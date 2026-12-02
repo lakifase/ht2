@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1" name="viewport">
-    <title>Магазинчик</title>
+    <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Магазин оборудования для саунд-дизайна</title>
     <link rel="stylesheet" href="./my.css">
 </head>
 
@@ -12,9 +13,8 @@
 
     <div class="container">
 
-
         <header>
-            <h5>Header</h5>
+            <h5>Учебный веб-проект: Основы HTML и CSS</h5>
         </header>
 
         <nav>
@@ -28,14 +28,14 @@
 
         <!-- начало уникального содержания страницы -->
         <main>
-            <h5>Магазин</h5>
+            <h5>Магазин оборудования для саунд-дизайна</h5>
 
             <!-- Учебная форма «корзины»: данные уходят методом GET на поиск Bing в новой вкладке,
              чтобы можно было увидеть параметры запроса: q, vendor_code, amount. -->
             <form action="https://www.bing.com/search" target="_blank">
                 <input type="hidden" name="q" value="search">
 
-                <!-- Карточки товаров создаёт js/shop.js из data/shop.json -->
+                <!-- Карточки товаров создаёт shop.js из shop.json -->
                 <ul id="node_for_insert"></ul>
 
                 <input type="submit" value="В корзину">
@@ -44,11 +44,11 @@
         <!-- окончание уникального содержания страницы -->
 
         <footer>
-            <p>Footer</p>
+            <h4><b>Для того, чтобы связаться с нами, позвоните на телефон: +7 (495) 772-95-90</b></h4>
         </footer>
     </div>
 
-    <script src="./js/shop.js" defer></script>
+    <script src="./shop.js" defer></script>
 </body>
 
 </html>

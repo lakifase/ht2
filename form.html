@@ -13,7 +13,7 @@
     <div class="container">
 
         <header>
-            <h5>Header</h5>
+            <h5>Разработка сайта на основе html и css</h5>
         </header>
 
         <nav>
@@ -27,52 +27,65 @@
 
         <!-- начало уникального содержания страницы -->
         <main>
-            <h5>Пример формы</h5>
+            <h5>Форма для получения промокода на сайте</h5>
 
             <form action="https://www.bing.com/search" target="_blank">
                 <!-- Скрытое поле: поисковый запрос для Bing, пользователю не виден -->
                 <input type="hidden" name="q" value="search">
 
-                <label>Example label
-                    <input type="text" name="var_01" value="01" placeholder="Example input placeholder">
+                <label>ИМЯ
+                    <input type="text" name="name" value="Семен" placeholder="Name input placeholder">
                 </label>
-                <label>Another label
-                    <input type="text" name="var_02" value="02" placeholder="Another input placeholder">
+                <label>ФАМИЛИЯ
+                    <input type="text" name="surname" value="Лобанов" placeholder="Surname input placeholder">
                 </label>
 
-                <label>Email
+                <label>ПОЧТА
                     <!-- type="email": браузер проверяет формат адреса -->
-                    <input type="email" autocomplete="email">
+                    <input type="email" autocomplete="email" value="lol@mail.ru">
                 </label>
-                <label>Password
+                <label>ПАРОЛЬ
                     <!-- type="password": вводимые символы скрыты -->
                     <input type="password" autocomplete="current-password">
                 </label>
-                <label>Address
-                    <input type="text" placeholder="1234 Main St">
+                <label>АДРЕС
+                    <input type="text" placeholder="street">
                 </label>
-                <label>City
+                <label>ГОРОД
                     <input type="text">
                 </label>
-                <label>State
-                    <!-- Выпадающий список; selected — пункт, выбранный по умолчанию -->
+                <label>Какой ваш любимый предмет в школе
                     <select>
-                        <option selected>Choose...</option>
-                        <option>...</option>
+                        <option selected>мяу</option>
+                        <option>русский</option>
+                        <option>математика</option>
+                        <option>физкультура</option>
+                        <option>изо</option>
+                        <option>география</option>
+                        <option>биология</option>
+                        <option>иностранный язык</option>
+                    </select>
+                </label>
+                <label>Кошка или собака?
+                    <select>
+                        <option selected>кого ты выберешь?</option>
+                        <option>кошка(мяу)</option>
+                        <option>собака(гав)</option>
                     </select>
                 </label>
 
-                <label><input type="radio" name="radioDefault"> Default radio</label>
-                <label><input type="radio" name="radioDefault" checked> Default checked radio</label>
+                <label><input type="radio" name="radioDefault">я согласен с тем, что отправляю данные на удаленный сервер</label>
+                <label><input type="radio" name="radioDefault" checked> я принимаю все блага мира (спасибо)</label>
 
-                <label><input type="checkbox"> Check me out</label>
+                <label><input type="checkbox">я подписываюсь на рассылку от вуза</label>
+                <label><input type="checkbox">опционально</label>
 
-                <button type="submit">Отправить</button>
+                <button type="submit">вот ваш промокод(тык)</button>
             </form>
         </main>
 
         <footer>
-            <p>Footer</p>
+            <p><h4><b>Для того, чтобы связаться с нами, позвоните на телеофн</b></h4></p>
         </footer>
     </div>
 </body>

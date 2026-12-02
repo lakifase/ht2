@@ -1,5 +1,5 @@
 // Запрашиваем и загружаем данные о товарах из файла shop.json.
-fetch("./data/shop.json")
+  fetch("./shop.json")
   .then(response => response.json())
   // Параметр data — массив объектов-товаров (сейчас в shop.json их 11),
   .then(data => {
