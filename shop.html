@@ -4,7 +4,6 @@
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1" name="viewport">
-    <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <title>Магазин оборудования для саунд-дизайна</title>
     <link rel="stylesheet" href="./my.css">
 </head>
@@ -30,15 +29,15 @@
         <main>
             <h5>Магазин оборудования для саунд-дизайна</h5>
 
-            <!-- Учебная форма «корзины»: данные уходят методом GET на поиск Bing в новой вкладке,
-             чтобы можно было увидеть параметры запроса: q, vendor_code, amount. -->
             <form action="https://www.bing.com/search" target="_blank">
                 <input type="hidden" name="q" value="search">
 
-                <!-- Карточки товаров создаёт shop.js из shop.json -->
-                <ul id="node_for_insert"></ul>
+                <!-- Добавлены классы Bootstrap для сетки, центрирования и удаления маркеров списка -->
+                <ul id="node_for_insert" class="row justify-content-center list-unstyled g-3"></ul>
 
-                <input type="submit" value="В корзину">
+                <div class="text-center mt-4">
+                    <input type="submit" class="btn btn-primary" value="В корзину">
+                </div>
             </form>
         </main>
         <!-- окончание уникального содержания страницы -->

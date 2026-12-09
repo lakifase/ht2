@@ -1,8 +1,9 @@
-@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css");
+@import url("./bootstrap.min.css");
 
+/* Сброс отступов и правильный расчет размеров блоков */
 * {
   box-sizing: border-box;
-  margin: 0.2rem;
+  margin: 1;
 }
 
 body {
@@ -10,7 +11,9 @@ body {
   color: #222;
 }
 
+/* Центрируем весь сайт и ограничиваем ширину */
 .container {
+  align-self: center;
   margin: 0 auto;
   max-width: 960px;
 }
@@ -25,32 +28,37 @@ h6 {
   margin: 0.2rem 0;
 }
 
+/* Рамки и отступы для основных блоков страницы */
 header,
 nav,
 main,
 footer {
   padding: 1rem;
   border: 1px solid #ccc;
+  margin-bottom: 0.5rem;
 }
 
 a {
   color: #0077cc;
 }
 
+/* Выделение текущей страницы в меню */
 .active {
   font-weight: bold;
   text-decoration: underline;
 }
 
-/* Меню просто в ряд */
+/* Меню в одну строку без точек */
 nav ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-around;
   list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-/* Форма: каждое поле с новой строки */
+/* Поля формы с новой строки */
 label {
   display: block;
   margin-bottom: 0.6rem;
@@ -64,11 +72,22 @@ select {
   width: 250px;
 }
 
-/* Карточки товаров в ряд */
+/* Фиксируем высоту фото в карточках (сетку теперь делает Bootstrap) */
+#node_for_insert img {
+  height: 150px;
+  object-fit: contain;
+}
+
+#people-list img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Карточки товаров в ряд ПО ЦЕНТРУ */
 #node_for_insert {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: center; /* было flex-start — из-за этого прижималось влево */
   gap: 1rem;
   list-style: none;
   padding: 0;
@@ -77,7 +96,9 @@ select {
 #node_for_insert li {
   display: flex;
   flex-direction: column;
-  width: 210px;
+  align-items: center; /* выравнивает содержимое внутри карточки по центру */
+  text-align: center;  /* выравнивает текст внутри карточки по центру */
+  width: 250px;
   padding: 0.8rem;
   border: 1px solid #ccc;
 }
@@ -92,17 +113,19 @@ select {
   width: 3rem;
 }
 
-/* Карточки участников в ряд */
+/* Карточки участников в ряд ПО ЦЕНТРУ */
 #people-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: center; /* было flex-start — из-за этого прижималось влево */
   gap: 1rem;
 }
 
 #people-list > div {
   display: flex;
   flex-direction: column;
+  align-items: center; /* выравнивает фото и ссылки по центру */
+  text-align: center;  /* выравнивает текст по центру */
   width: 250px;
   padding: 0.8rem;
   border: 1px solid #ccc;
